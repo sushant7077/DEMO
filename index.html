@@ -3,19 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Airline Finance Suite</title>
+<title>ABSLI PROD SUPPORT DASHBOARD</title>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Inter,'Segoe UI',sans-serif}
 body{background:#f1f5f9;color:#0f172a}
 .app{display:flex;min-height:100vh}
-.sidebar{width:260px;background:#fff;border-right:1px solid #e2e8f0;padding:18px 12px;display:flex;flex-direction:column;position:fixed;height:100vh}
+.sidebar{width:280px;background:#fff;border-right:1px solid #e2e8f0;padding:18px 12px;display:flex;flex-direction:column;position:fixed;height:100vh}
 .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:15px;padding:6px 8px 20px;border-bottom:1px solid #f1f5f9}
 .sidebar nav{margin-top:16px;display:flex;flex-direction:column;gap:4px}
 .sidebar nav a{padding:12px;text-decoration:none;color:#475569;border-radius:8px;font-size:14px;cursor:pointer}
 .sidebar nav a.active{background:#1e40af;color:#fff;font-weight:700}
 .version{margin-top:auto;color:#94a3b8;font-size:12px;padding:10px;border-top:1px solid #f1f5f9}
-.main{margin-left:260px;flex:1}
+.main{margin-left:280px;flex:1}
 .topbar{background:#fff;padding:14px 28px;display:flex;justify-content:flex-end;border-bottom:1px solid #e2e8f0}
 .user-area{display:flex;align-items:center;gap:12px}
 .avatar{width:36px;height:36px;background:#1e40af;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px}
@@ -48,61 +48,60 @@ input,select{padding:10px;border:1px solid #cbd5e1;border-radius:8px;width:100%}
 <body>
 <div class="app">
 <aside class="sidebar">
-<div class="brand">✈️ <span>Airline Finance Suite</span></div>
+<div class="brand">🛡️ <span>ABSLI PROD SUPPORT DASHBOARD</span></div>
 <nav>
 <a class="active" onclick="showPage('dashboard',this)">⊞ Dashboard</a>
-<a onclick="showPage('invoices',this)">📄 Invoice Management</a>
-<a onclick="showPage('fleet',this)">✈️ Fleet Management</a>
-<a onclick="showPage('vendor',this)">👥 Vendor Management</a>
+<a onclick="showPage('invoices',this)">🎫 TOTAL PROD TICKETS</a>
+<a onclick="showPage('fleet',this)">📋 JIRA TICKETS</a>
+<a onclick="showPage('vendor',this)">🎬 Insta Video</a>
 </nav>
-<div class="version">v1.0 • GitHub Only • No Backend</div>
+<div class="version">v1.0 • ABSLI PROD SUPPORT</div>
 </aside>
 
 <main class="main">
-<header class="topbar"><div class="user-area">🔔 <div class="avatar">JA</div><div><b>John Admin</b><small>Tenant Admin</small></div></div></header>
+<header class="topbar"><div class="user-area">🔔 <div class="avatar">AS</div><div><b>ABSLI Support</b><small>Prod Support Team</small></div></div></header>
 
 <!-- DASHBOARD PAGE -->
 <div id="page-dashboard" class="content">
-<h1>Overview</h1><p class="subtitle">Welcome back! Here's what's happening with your airline operations.</p>
+<h1>Overview</h1><p class="subtitle">Here's the current status of ABSLI production applications and support operations.</p>
 <div class="kpi-grid">
-<div class="kpi-card blue"><div class="kpi-top"><span>Total Invoices</span><div class="icon">📄</div></div><h2 id="total-invoices">6</h2><span class="trend green">↗ +12% from last month</span></div>
-<div class="kpi-card yellow"><div class="kpi-top"><span>Pending Approvals</span><div class="icon">🕒</div></div><h2 id="pending-approvals">3</h2><span class="trend red">0 nearing SLA</span></div>
-<div class="kpi-card pink"><div class="kpi-top"><span>Payments Due</span><div class="icon">$</div></div><h2 id="payments-due">$2.4M</h2><span class="trend red">5 overdue</span></div>
-<div class="kpi-card green"><div class="kpi-top"><span>SLA Compliance</span><div class="icon">📊</div></div><h2>94.2%</h2><span class="trend green">↗ Above target</span></div>
+<div class="kpi-card blue"><div class="kpi-top"><span>TOTAL PROD TICKETS</span><div class="icon">🎫</div></div><h2 id="total-invoices">6</h2><span class="trend green">↗ +12% from last month</span></div>
+<div class="kpi-card yellow"><div class="kpi-top"><span>JIRA TICKETS</span><div class="icon">📋</div></div><h2 id="pending-approvals">3</h2><span class="trend red">0 nearing SLA</span></div>
+<div class="kpi-card pink"><div class="kpi-top"><span>HOTFIX JIRA</span><div class="icon">🔥</div></div><h2 id="payments-due">5</h2><span class="trend red">5 overdue</span></div>
+<div class="kpi-card green"><div class="kpi-top"><span>INSTA VIDEO</span><div class="icon">🎬</div></div><h2>94.2%</h2><span class="trend green">↗ Above target</span></div>
 </div>
 <div class="card"><h3>Recent Activity</h3><div id="activity-list"></div></div>
-<div class="charts-grid"><div class="card"><h3>Invoices by Status</h3><canvas id="statusChart"></canvas></div><div class="card"><h3>Payments - Last 6 Months</h3><canvas id="paymentChart"></canvas></div></div>
+<div class="charts-grid"><div class="card"><h3>Prod Tickets by Status</h3><canvas id="statusChart"></canvas></div><div class="card"><h3>JIRA Tickets - Last 6 Months</h3><canvas id="paymentChart"></canvas></div></div>
 </div>
 
-<!-- INVOICE PAGE -->
+<!-- TOTAL PROD TICKETS PAGE -->
 <div id="page-invoices" class="content" style="display:none">
-<h1>Invoice Management</h1><p class="subtitle">Add new invoice - it saves in your browser, no backend needed.</p>
+<h1>TOTAL PROD TICKETS</h1><p class="subtitle">Add new prod ticket - it saves in your browser, no backend needed.</p>
 <div class="card"><div class="form-grid">
-<div><label>Invoice ID</label><input id="inv-id" placeholder="INV-2024-004"></div>
-<div><label>Vendor</label><input id="inv-vendor" placeholder="Boeing Commercial"></div>
-<div><label>Amount</label><input id="inv-amount" placeholder="$450,000"></div>
-<button class="btn" onclick="addInvoice()">+ Add Invoice</button>
+<div><label>Ticket ID</label><input id="inv-id" placeholder="PROD-2024-004"></div>
+<div><label>Application</label><input id="inv-vendor" placeholder="ABSLI Portal"></div>
+<div><label>Issue</label><input id="inv-amount" placeholder="Login issue"></div>
+<button class="btn" onclick="addInvoice()">+ Add Ticket</button>
 </div></div>
-<div class="card"><h3>All Invoices</h3><table><thead><tr><th>ID</th><th>Vendor</th><th>Amount</th><th>Status</th><th>Action</th></tr></thead><tbody id="invoice-body"></tbody></table></div>
+<div class="card"><h3>All Prod Tickets</h3><table><thead><tr><th>ID</th><th>Application</th><th>Issue</th><th>Status</th><th>Action</th></tr></thead><tbody id="invoice-body"></tbody></table></div>
 </div>
 
-<!-- FLEET / VENDOR PAGES -->
-<div id="page-fleet" class="content" style="display:none"><h1>Fleet Management</h1><p class="subtitle">GitHub Only Version</p><div class="card"><p>✈️ Boeing 737 - Active • Airbus A320 - Maintenance • Boeing 787 - Active</p></div></div>
-<div id="page-vendor" class="content" style="display:none"><h1>Vendor Management</h1><p class="subtitle">GitHub Only Version</p><div class="card"><p>👥 Boeing Commercial • Airbus • GE Aviation</p></div></div>
+<!-- JIRA TICKETS PAGE -->
+<div id="page-fleet" class="content" style="display:none"><h1>JIRA TICKETS</h1><p class="subtitle">ABSLI JIRA Tracking</p><div class="card"><p>📋 JIRA-101 - Prod Bug - Open • JIRA-102 - Hotfix - In Progress • JIRA-103 - Enhancement - Done</p></div></div>
+
+<!-- INSTA VIDEO PAGE -->
+<div id="page-vendor" class="content" style="display:none"><h1>Insta Video</h1><p class="subtitle">ABSLI Insta Video Support</p><div class="card"><p>🎬 Insta Video Upload Issue • Video Playback Bug • Video Processing Delay</p></div></div>
 
 </main>
 </div>
 
 <script>
-// DATA - This is your DATABASE. Edit here to change dashboard.
 let invoices = JSON.parse(localStorage.getItem('invoices')) || [
-  {id:'INV-2024-001', vendor:'Boeing Commercial', amount:'$450,000', status:'Pending'},
-  {id:'INV-2024-002', vendor:'Airbus', amount:'$1.2M', status:'Paid'},
-  {id:'INV-2024-003', vendor:'GE Aviation', amount:'$750,000', status:'Overdue'},
+  {id:'PROD-2024-001', vendor:'ABSLI Portal', amount:'Login fails', status:'Pending'},
+  {id:'PROD-2024-002', vendor:'ABSLI App', amount:'Payment error', status:'Paid'},
+  {id:'PROD-2024-003', vendor:'Insta Video', amount:'Video not loading', status:'Overdue'},
 ];
-
 function save(){ localStorage.setItem('invoices', JSON.stringify(invoices)); render(); }
-
 function render(){
   document.getElementById('total-invoices').textContent = invoices.length;
   document.getElementById('pending-approvals').textContent = invoices.filter(i=>i.status==='Pending').length;
@@ -111,16 +110,15 @@ function render(){
     <td><span class="pill ${inv.status}">${inv.status}</span></td>
     <td><button onclick="deleteInvoice(${idx})">Delete</button></td></tr>`).join('');
   document.getElementById('activity-list').innerHTML = invoices.slice(0,3).map(inv=>`
-    <div class="activity-row"><div class="act-icon blue">✓</div><div class="act-text"><b>Invoice ${inv.status}</b><p>${inv.id} from ${inv.vendor} - ${inv.amount}</p></div><span class="time">Just now</span></div>`).join('');
+    <div class="activity-row"><div class="act-icon blue">✓</div><div class="act-text"><b>Ticket ${inv.status}</b><p>${inv.id} from ${inv.vendor} - ${inv.amount}</p></div><span class="time">Just now</span></div>`).join('');
 }
-
 function addInvoice(){
   const id = document.getElementById('inv-id').value;
   const vendor = document.getElementById('inv-vendor').value;
   const amount = document.getElementById('inv-amount').value;
-  if(!id || !vendor) return alert('Fill ID and Vendor');
-  invoices.unshift({id, vendor, amount: amount || '$0', status:'Pending'});
-  save(); alert('Invoice Added!');
+  if(!id || !vendor) return alert('Fill ID and Application');
+  invoices.unshift({id, vendor, amount: amount || 'Issue', status:'Pending'});
+  save(); alert('Ticket Added!');
 }
 function deleteInvoice(idx){ invoices.splice(idx,1); save(); }
 function showPage(page, el){
@@ -131,9 +129,8 @@ function showPage(page, el){
   });
 }
 render();
-// Charts
-new Chart(document.getElementById('statusChart'), {type:'doughnut', data:{labels:['Paid','Pending','Overdue','Draft'], datasets:[{data:[12,3,5,2], backgroundColor:['#22c55e','#eab308','#ef4444','#94a3b8']}]}, options:{cutout:'65%', plugins:{legend:{position:'bottom'}}}});
-new Chart(document.getElementById('paymentChart'), {type:'bar', data:{labels:['Jul','Aug','Sep','Oct','Nov','Dec'], datasets:[{label:'Paid ($M)', data:[1.2,1.8,1.4,2.1,2.4,1.9], backgroundColor:'#1e40af', borderRadius:6},{label:'Due ($M)', data:[0.4,0.6,0.9,0.5,0.8,2.4], backgroundColor:'#f59e0b', borderRadius:6}]}, options:{plugins:{legend:{position:'bottom'}}, scales:{y:{beginAtZero:true}}}});
+new Chart(document.getElementById('statusChart'), {type:'doughnut', data:{labels:['Resolved','Pending','Overdue','In Progress'], datasets:[{data:[12,3,5,2], backgroundColor:['#22c55e','#eab308','#ef4444','#94a3b8']}]}, options:{cutout:'65%', plugins:{legend:{position:'bottom'}}}});
+new Chart(document.getElementById('paymentChart'), {type:'bar', data:{labels:['Jul','Aug','Sep','Oct','Nov','Dec'], datasets:[{label:'Resolved', data:[12,18,14,21,24,19], backgroundColor:'#1e40af', borderRadius:6},{label:'Hotfix', data:[4,6,9,5,8,5], backgroundColor:'#f59e0b', borderRadius:6}]}, options:{plugins:{legend:{position:'bottom'}}, scales:{y:{beginAtZero:true}}}});
 </script>
 </body>
 </html>
